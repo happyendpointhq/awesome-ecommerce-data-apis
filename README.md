@@ -173,6 +173,7 @@ Competitive pricing and history. Almost all of this is third-party.
 - [Netrows](https://www.netrows.com/) - Amazon product data without affiliate requirements.
 - [Prisync](https://prisync.com/) - Competitor price tracking aimed at retailers rather than developers.
 - [Price2Spy](https://www.price2spy.com/) - Price monitoring and repricing.
+- [Pandapi Shopify Products Price Monitor](https://apify.com/blueberry_rainstorm/shopify-products-price-monitor) - Daily price, stock and new-product changes across whole Shopify and WooCommerce stores, read from each store's public catalog. Reports only what changed, per variant. Paid per use on Apify, no subscription. No Amazon or marketplaces.
 
 ---
 
