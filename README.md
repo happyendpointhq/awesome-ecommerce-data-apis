@@ -209,6 +209,7 @@ August 2026 and moves often.
 
 - [Bright Data](https://brightdata.com/) - Largest proxy network, hundreds of pre-built retailer scrapers. Residential proxies around $10.50/GB. Strongest option for heavily protected targets at scale.
 - [Apify](https://apify.com/store) - Marketplace of ready-made scrapers covering most major retailers. Pricing varies per actor: compute unit, per result, or subscription.
+- [Happy Endpoint Apify actors](https://github.com/happyendpointhq/happyendpoint-apify-actors) - Our own no-code actors on Apify for Sephora, IKEA, Tesco, Kohl's, Houzz products, Ninja grocery and iGraal cashback, listed by platform. Pricing per actor on Apify.
 - [Oxylabs](https://oxylabs.io/products/scraper-api/ecommerce) - Dedicated ecommerce scraper API. Residential proxies from around $8/GB.
 - [ScraperAPI](https://www.scraperapi.com/) - Simple proxy and rendering, from around $49/month for 100k credits. Best value at low volume on a single target.
 - [Zyte](https://www.zyte.com/) - Pay-as-you-go with difficulty tiers.
