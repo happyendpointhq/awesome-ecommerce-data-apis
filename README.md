@@ -173,6 +173,7 @@ Competitive pricing and history. Almost all of this is third-party.
 - [Netrows](https://www.netrows.com/) - Amazon product data without affiliate requirements.
 - [Prisync](https://prisync.com/) - Competitor price tracking aimed at retailers rather than developers.
 - [Price2Spy](https://www.price2spy.com/) - Price monitoring and repricing.
+- [URL to Price](https://urltoprice.com/docs) - Price, old price, currency, stock status and product details from the product page URL of any store; pages are loaded by real browsers. Free tier of 100 responses a month (1,000 in the first month) after email confirmation; paid plans for more.
 
 ---
 
